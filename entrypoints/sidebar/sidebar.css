@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+}
+
+.radix-themes {
+  --default-font-family: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --heading-font-family: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --code-font-family: 'Geist Mono Variable', 'Menlo', 'Monaco', 'Courier New', monospace;
+  --strong-font-family: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --em-font-family: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --quote-font-family: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: var(--code-font-family);
+  --balance-color: #FF9700;
+}
+
+/* Dark: black bg, white text, orange balances, orange accent */
+.radix-themes.dark {
+  --color-background: #050505;
+  --color-panel-solid: #111111;
+  --color-panel-translucent: rgba(17, 17, 17, 0.85);
+  --color-surface: rgba(17, 17, 17, 0.6);
+  --balance-color: #FF9700;
+  --accent-9: #FF9700;
+  --accent-10: #FF9700;
+  --accent-a3: rgba(255, 151, 0, 0.2);
+  --accent-a4: rgba(255, 151, 0, 0.3);
+}
+
+/* Light: white bg, black text, night-sky balances, night-sky accent */
+.radix-themes.light {
+  --color-background: #FCFEFE;
+  --color-panel-solid: #ffffff;
+  --color-panel-translucent: rgba(255, 255, 255, 0.85);
+  --color-surface: rgba(255, 255, 255, 0.85);
+  --balance-color: #0A2E6E;
+  --accent-9: #0A2E6E;
+  --accent-10: #0A2E6E;
+  --accent-a3: rgba(10, 46, 110, 0.25);
+  --accent-a4: rgba(10, 46, 110, 0.35);
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
